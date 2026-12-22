@@ -1,0 +1,148 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 36px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f1f5f9;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1e293b;
+}
+
+.the-form {
+    width: 660px;
+    max-width: 100%;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.12);
+}
+
+.the-form header {
+    padding: 20px 26px;
+    background-color: #0f766e;
+    color: #FFFFFF;
+}
+
+.the-form header h1 {
+    margin: 0 0 6px;
+    font-size: 22px;
+}
+
+.the-form header p {
+    margin: 0;
+    font-size: 13.5px;
+    color: #ccfbf1;
+}
+
+.contact-form {
+    padding: 24px 26px 26px;
+}
+
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.dong-2-cot .form-group {
+    margin-bottom: 0;
+}
+
+.form-group label {
+    margin-bottom: 6px;
+    font-size: 13.5px;
+    font-weight: bold;
+    color: #334155;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 14px;
+    color: #0f172a;
+    background-color: #ffffff;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #0f766e;
+    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+}
+
+.checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+    font-size: 13.5px;
+    color: #334155;
+}
+
+.checkbox-row input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #0f766e;
+    cursor: pointer;
+}
+
+.checkbox-row label {
+    cursor: pointer;
+}
+
+.button-row {
+    display: flex;
+    gap: 12px;
+}
+
+.button-row button {
+    padding: 10px 22px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-submit {
+    background-color: #0f766e;
+    color: #ffffff;
+}
+
+.btn-submit:hover {
+    background-color: #0d645d;
+}
+
+.btn-reset {
+    background-color: #e2e8f0;
+    color: #1e293b;
+}
+
+.btn-reset:hover {
+    background-color: #cbd5e1;
+}
+
+@media (max-width: 600px) {
+    .dong-2-cot {
+        grid-template-columns: 1fr;
+    }
+}

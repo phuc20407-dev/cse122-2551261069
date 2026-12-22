@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 36px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f1f5f9;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1e293b;
+}
+
+.the-cv {
+    width: 860px;
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+}
+
+.cot-trai {
+    padding: 34px 24px;
+    background: linear-gradient(180deg, #1565C0, #0d3f7a);
+    color: #FFFFFF;
+}
+
+.profile-header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 18px;
+    background-color: #FFFFFF;
+    color: #1565C0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.profile-header h1 {
+    margin: 0 0 6px;
+    font-size: 22px;
+}
+
+.chuc-danh {
+    margin: 0;
+    font-size: 13.5px;
+    font-style: italic;
+    color: #dbeafe;
+}
+
+.lien-he {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    font-size: 13.5px;
+    line-height: 2.1;
+}
+
+.lien-he span {
+    display: inline-block;
+    width: 20px;
+}
+
+.cot-phai {
+    padding: 30px 32px;
+    background-color: #ffffff;
+}
+
+.cv-section {
+    margin-bottom: 22px;
+}
+
+.cv-section:last-child {
+    margin-bottom: 0;
+}
+
+.cot-phai h3 {
+    margin: 0 0 10px;
+    padding-bottom: 6px;
+    color: #1565C0;
+    font-size: 16px;
+    border-bottom: 2px solid #e3ebf5;
+}
+
+.cv-section p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #334155;
+}
+
+.ky-nang {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.ky-nang li {
+    padding: 5px 14px;
+    background-color: #e8f1fb;
+    color: #1565C0;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 999px;
+}
+
+.links a {
+    color: #1565C0;
+    text-decoration: underline;
+}
+
+@media (max-width: 680px) {
+    .the-cv {
+        grid-template-columns: 1fr;
+    }
+
+    .cot-phai {
+        padding: 24px 20px;
+    }
+}
