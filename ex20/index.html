@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phòng thí nghiệm hiệu ứng ảnh – CSS3 & SVG Filter</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <svg class="svg-defs" width="0" height="0" aria-hidden="true">
+        <defs>
+            <filter id="song">
+                <feTurbulence type="fractalNoise" baseFrequency="0.02 0.08" numOctaves="2" result="noise"/>
+                <feDisplacementMap in="SourceGraphic" in2="noise" scale="12" xChannelSelector="R" yChannelSelector="G"/>
+            </filter>
+        </defs>
+    </svg>
+
+    <main class="phong-thi-nghiem">
+        <section class="khung-anh">
+            <img id="anh-demo" src="images/hoahong.gif" alt="Hoa hồng" class="fx-gray">
+            <p class="chu-nghe-thuat">Special For You</p>
+        </section>
+
+        <div class="thanh-nut" id="thanh-nut">
+            <button type="button" class="nut active" data-fx="fx-gray">Gray</button>
+            <button type="button" class="nut" data-fx="fx-xray">Xray</button>
+            <button type="button" class="nut" data-fx="fx-invert">Invert</button>
+            <button type="button" class="nut" data-fx="fx-fliph">FlipH</button>
+            <button type="button" class="nut" data-fx="fx-flipv">FlipV</button>
+            <button type="button" class="nut" data-fx="fx-glow">Glow</button>
+            <button type="button" class="nut" data-fx="fx-shadow">Shadow</button>
+            <button type="button" class="nut" data-fx="fx-bold-shadow">Bold Shadow</button>
+            <button type="button" class="nut" data-fx="fx-drop-shadow">DropShadow</button>
+            <button type="button" class="nut" data-fx="fx-blur">Blur</button>
+            <button type="button" class="nut" data-fx="fx-wave">Wave</button>
+            <button type="button" class="nut" data-fx="fx-mask">Mask</button>
+            <button type="button" class="nut" data-fx="fx-alpha">Alpha</button>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
