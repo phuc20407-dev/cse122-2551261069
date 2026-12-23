@@ -5,6 +5,8 @@ frmClb.addEventListener("submit", function (e) {
     e.preventDefault();
 
     if (!frmClb.checkValidity()) {
+        ketQua.classList.add("d-none");
+        ketQua.textContent = "";
         frmClb.reportValidity();
         return;
     }

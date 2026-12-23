@@ -167,6 +167,7 @@ if (typeof document !== "undefined") {
             vuaTinh = true;
         } catch (err) {
             capNhatManHinh("Lỗi");
+            bieuThuc = "";
             vuaTinh = true;
         }
     }
@@ -211,6 +212,7 @@ if (typeof document !== "undefined") {
             tinhKetQua();
         } else if (key === "Backspace") {
             bieuThuc = bieuThuc.slice(0, -1);
+            vuaTinh = false;
             capNhatManHinh(bieuThuc ? elKetQua.textContent : "0");
         } else if (key === "Escape") {
             xoaTatCa();
